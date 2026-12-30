@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 140 432 232" role="img" aria-label="EPX Technologies">
+  <rect x="48" y="148" width="416" height="216" rx="36" fill="#07101c" stroke="#1d4f9a" stroke-width="2"/>
+  <rect x="72" y="196" width="10" height="120" rx="4" fill="#d4af37"/>
+  <g fill="none" stroke="#2f7fe0" stroke-width="6" stroke-linecap="round">
+    <path d="M108 214 h46"/>
+    <path d="M108 256 h70"/>
+    <path d="M108 298 h40"/>
+  </g>
+  <circle cx="168" cy="214" r="7" fill="#d4af37"/>
+  <circle cx="192" cy="256" r="7" fill="#4db4ff"/>
+  <circle cx="162" cy="298" r="7" fill="#d4af37"/>
+  <text x="300" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#4db4ff" letter-spacing="6">EPX</text>
+</svg>
